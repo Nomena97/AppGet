@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- GET brand (logo) -->
+    <color name="get_blue">#5D78FF</color>
+    <color name="get_green">#82E0AA</color>
+    <color name="get_black">#FF121212</color>
+
+    <!-- UI (event-management design) -->
+    <color name="primary_green">#2D9C64</color>
+    <color name="primary_green_dark">#1F7A4E</color>
+    <color name="accent_orange">#FF8A3D</color>
+    <color name="background_light">#FFF8F9FA</color>
+    <color name="surface_white">#FFFFFFFF</color>
+    <color name="text_primary">#FF1A1A1A</color>
+    <color name="text_secondary">#FF6B7280</color>
+    <color name="chip_background">#FFF1F3F5</color>
+    <color name="divider">#FFE5E7EB</color>
+    <color name="map_placeholder">#FFE8EDF2</color>
+
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+</resources>

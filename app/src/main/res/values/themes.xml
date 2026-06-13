@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.GETAPP" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/background_light</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@color/surface_white</item>
+        <item name="android:windowBackground">@color/background_light</item>
+        <item name="colorPrimary">@color/primary_green</item>
+        <item name="colorPrimaryVariant">@color/primary_green_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/get_blue</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="materialButtonStyle">@style/Widget.GETAPP.Button</item>
+        <item name="textInputStyle">@style/Widget.GETAPP.TextInput</item>
+    </style>
+
+    <style name="Theme.GETAPP.Splash" parent="Theme.GETAPP">
+        <item name="android:statusBarColor">@color/get_black</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowBackground">@color/get_black</item>
+    </style>
+
+    <style name="Widget.GETAPP.Button" parent="Widget.MaterialComponents.Button">
+        <item name="cornerRadius">@dimen/corner_button</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:paddingBottom">14dp</item>
+    </style>
+
+    <style name="Widget.GETAPP.Button.Primary" parent="Widget.GETAPP.Button">
+        <item name="backgroundTint">@color/primary_green</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+    <style name="Widget.GETAPP.Button.Outlined" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="cornerRadius">@dimen/corner_button</item>
+        <item name="strokeColor">@color/primary_green</item>
+        <item name="android:textColor">@color/primary_green</item>
+    </style>
+
+    <style name="Widget.GETAPP.TextInput" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">@dimen/corner_button</item>
+        <item name="boxCornerRadiusTopEnd">@dimen/corner_button</item>
+        <item name="boxCornerRadiusBottomStart">@dimen/corner_button</item>
+        <item name="boxCornerRadiusBottomEnd">@dimen/corner_button</item>
+        <item name="boxStrokeColor">@color/primary_green</item>
+        <item name="hintTextColor">@color/text_secondary</item>
+    </style>
+
+    <style name="TextAppearance.GETAPP.Headline" parent="TextAppearance.MaterialComponents.Headline5">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="TextAppearance.GETAPP.Section" parent="TextAppearance.MaterialComponents.Subtitle1">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="TextAppearance.GETAPP.Body" parent="TextAppearance.MaterialComponents.Body1">
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+
+</resources>

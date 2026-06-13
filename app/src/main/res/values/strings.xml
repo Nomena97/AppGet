@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GET APP</string>
+    <string name="splash_title">GET APP</string>
+    <string name="splash_headline">GET APP</string>
+    <string name="splash_subtitle">Groupe des Etudiants en Telecommunications — evenements de la filiere, hors ligne.</string>
+    <string name="get_filiere">Telecommunications — GET</string>
+    <string name="home_greeting">Bonjour ! Explorez les evenements.</string>
+
+    <string name="label_username">Nom utilisateur</string>
+    <string name="label_password">Mot de passe</string>
+    <string name="login">Connexion</string>
+    <string name="login_subtitle">Espace securise pour les responsables de la filiere.</string>
+    <string name="logout">Deconnexion</string>
+    <string name="invalid_login">Identifiants invalides</string>
+
+    <string name="events">Evenements</string>
+    <string name="upcoming_events">Evenements a venir</string>
+    <string name="no_events">Aucun evenement disponible</string>
+    <string name="open_admin">Acces Admin</string>
+    <string name="admin_dashboard">Dashboard Admin</string>
+    <string name="add_event">Ajouter evenement</string>
+
+    <string name="search_hint">Rechercher un evenement</string>
+    <string name="categories">Categories</string>
+    <string name="category_all">Tous</string>
+    <string name="category_sport">Sport</string>
+    <string name="category_conference">Conference</string>
+    <string name="category_formation">Formation</string>
+    <string name="category_visite">Visite</string>
+    <string name="category_ag">Assemblee</string>
+
+    <string name="nav_events">Evenements</string>
+    <string name="nav_admin">Admin</string>
+
+    <string name="event_details">Details de l evenement</string>
+    <string name="about">A propos</string>
+
+    <string name="title">Titre</string>
+    <string name="description">Description</string>
+    <string name="speakers">Intervenants</string>
+    <string name="place">Lieu</string>
+    <string name="date">Date</string>
+    <string name="time">Heure</string>
+    <string name="event_image">Image de l evenement</string>
+    <string name="pick_image">Choisir une image (galerie)</string>
+    <string name="image_save_failed">Impossible d enregistrer l image</string>
+    <string name="latitude">Latitude</string>
+    <string name="longitude">Longitude</string>
+    <string name="save">Enregistrer</string>
+    <string name="edit_event">Modifier evenement</string>
+    <string name="create_event">Creer evenement</string>
+    <string name="delete">Supprimer</string>
+    <string name="confirm_delete">Supprimer cet evenement ?</string>
+    <string name="cancel">Annuler</string>
+
+    <string name="view_details">Voir details</string>
+    <string name="open_in_maps">Voir sur la carte</string>
+    <string name="hosted_by">Organise par %1$s</string>
+
+    <string name="required_field">Champ requis</string>
+</resources>

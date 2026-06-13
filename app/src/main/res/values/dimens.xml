@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="corner_card">20dp</dimen>
+    <dimen name="corner_button">16dp</dimen>
+    <dimen name="corner_search">24dp</dimen>
+    <dimen name="corner_image">18dp</dimen>
+    <dimen name="screen_padding">20dp</dimen>
+    <dimen name="card_elevation">4dp</dimen>
+</resources>
